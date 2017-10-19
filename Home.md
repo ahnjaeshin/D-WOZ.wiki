@@ -5,6 +5,8 @@ TODO:
 
 speech -> front -> text -> back -> matching -> text -> front -> speech
 
+일단은 완성부터! 그 다음 내부를 딥러닝으로 하기 (아마 겨울)
+
 speech 처리는 주요 요구사항이 아님!!!!!!!!
 text algorithm ml 보통은 하나의 타겟 function
 
