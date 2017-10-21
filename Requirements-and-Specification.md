@@ -28,6 +28,8 @@ must contain
 4. analysis : report containing result of experiments
 
 ## bubbles(가명, busywrite의 bubble 응용)
+연구는 controlled, restriction이 있어야 한다 => 특정 flow를 따름
+
 ### instruction
 ### scenario
 ### trigger
@@ -45,3 +47,47 @@ one action can lead to several behavior
 
 
 
+## Pages
+### landing page (/landing)
+brief instruction about this service
+can sign up, sign in or enter magic code for starting experiments
+
+### Experiments page (/experiments)
+one experiment can contain multiple agents
+have sidebar : show experiment list
+can create new experiment or launch test of existing one
+
+### Build page (/experiments/:id/build)
+build new experiment, consists of steps
+1. what the user should input (user info) forms
+2. make flow => drag and drop to connect `bubbles`
+3. what to do after experiment
+4. experiment guidelines
+5. ???
+
+press create
+
+### test launch
+#### wizard 
+=> input experiment info (number, date, etc...)
+wait for user to connect (waiting..)
+connect 후 monitor, can interrupt
+
+### user
+ press experiment start
+ do as it says
+
+
+
+
+## experiments
+use 3d printed, voice interaction agent like case or smartphone, another notebook, any device
+
+## test
+use RESTful HTTP server communication
+future work : can handle multiple tests at once, every time someone connect to same magic link, monitor is shown with grid
+
+## 개발
+front end - angular  
+backend - django  
+css framework : [PrimeNG](https://www.primefaces.org/primeng/#/)
