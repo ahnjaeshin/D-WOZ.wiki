@@ -64,6 +64,6 @@
 
 * [[UserModel]]
 * [[ExperimentModel]]
-* [[TesttModel]]
+* [[TestModel]]
 * [[CommentModel]]
 * [[AlarmModel]]
