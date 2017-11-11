@@ -1,19 +1,69 @@
-# Schedule
-| Week | TODO |
-| :------: | ---------:|
-|9주| planning |
-|10주| Sprint1 |
-|11주| Sprint2 |
-|12주| Sprint3 |
-|13주| Sprint4 |
-|14주| Sprint5 |
-|15주| Final |
+**TODO**
+  * [[TODO list]]
 
-planning ~ 10/31
-> requirement & design
+# [[Route]]
 
-Sprint1 ~11/4
-features 
+# [[Components]]
 
-Sprint2
-> demo
+* Landing
+    * [[LandingComponent]]
+* Experiment
+    * [[ExperimentListComponent]]
+    * [[ExperimentDetailComponent]]
+    * [[ExperimentCreateComponent]]
+    * [[ExperimentAnalysisComponent]]
+    * [[ExperimentTestComponent]]
+* Test
+    * [[TestListComponent]]
+    * [[TestDetailComponent]]
+* Signin
+    * [[SigninComponent]]
+    * [[Signupcomponent]]
+
+
+# [[Classes and Interfaces]]
+
+* [[User]]
+* [[Experiment]]
+* [[Test]]
+* [[Comment]]
+* [[Board]]
+* [[Alarm]]
+
+# [[Services]]
+
+* [[User]]
+* [[ExperimentService]]
+* [[TestService]]
+* [[CommentService]]
+* [[AlarmService]]
+* [[SpeechService]]
+* [[TextService]]
+
+# [[APIs]] (RESTful)
+
+* [[SignInAPI]]
+* [[SignUpAPI]]
+* [[ExperimentAPI]]
+* [[TestAPI]]
+* [[CommentAPI]]
+* [[AlarmAPI]] 
+* [[SpeechAPI]]
+* [[TextAPI]]
+
+# [[Controllers]]
+
+* [[UserController]]
+* [[ExperimentController]]
+* [[TestController]]
+* [[CommentController]]
+* [[AlarmController]]
+* [[TextController]]
+
+# [[Models]]
+
+* [[UserModel]]
+* [[ExperimentModel]]
+* [[TesttModel]]
+* [[CommentModel]]
+* [[AlarmModel]]
