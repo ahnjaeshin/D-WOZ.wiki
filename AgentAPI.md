@@ -14,7 +14,7 @@ json
           action: {
             talk: string,
           },
-          behavior: [
+          behaviors: [
             {
               id: number,
               behavior: string
