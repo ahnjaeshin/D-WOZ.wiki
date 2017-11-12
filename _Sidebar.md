@@ -73,6 +73,7 @@
 * [[UserModel]]
 * [[ExperimentModel]]
 * [[AgentModel]]
+  * [[DialogModel]]
 * [[TestModel]]
 * [[CommentModel]]
 * [[AlarmModel]]
