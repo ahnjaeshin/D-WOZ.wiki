@@ -12,6 +12,7 @@
     * [[ExperimentDetailComponent]]
     * [[ExperimentCreateComponent]]
     * [[ExperimentAnalysisComponent]]
+    * [[ExperimentEditComponent]]
     * [[ExperimentTestComponent]]
 * Test
     * [[TestListComponent]]
