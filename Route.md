@@ -13,6 +13,8 @@ default : landing page
 
 `/experiments/:id/analysis` : [[ExperimentAnalysisComponent]]
 
+`/experiments/:id/edit` : [[ExperimentEditComponent]]
+
 `/experiments/:id/test` : [[ExperimentTestComponent]]  
 => create new test instance with code
 
