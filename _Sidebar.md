@@ -37,8 +37,9 @@
 
 # [[Services]]
 
-* [[User]]
+* [[AuthService]]
 * [[ExperimentService]]
+* [[AgentService]]
 * [[TestService]]
 * [[CommentService]]
 * [[AlarmService]]
@@ -50,6 +51,7 @@
 * [[SignInAPI]]
 * [[SignUpAPI]]
 * [[ExperimentAPI]]
+* [[AgentAPI]]
 * [[TestAPI]]
 * [[CommentAPI]]
 * [[AlarmAPI]] 
@@ -60,6 +62,7 @@
 
 * [[UserController]]
 * [[ExperimentController]]
+* [[AgentController]]
 * [[TestController]]
 * [[CommentController]]
 * [[AlarmController]]
@@ -69,6 +72,7 @@
 
 * [[UserModel]]
 * [[ExperimentModel]]
+* [[AgentModel]]
 * [[TestModel]]
 * [[CommentModel]]
 * [[AlarmModel]]
