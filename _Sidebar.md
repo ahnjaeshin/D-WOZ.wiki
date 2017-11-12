@@ -30,6 +30,7 @@
 
 * [[User]]
 * [[Experiment]]
+* [[Agent]]
 * [[Test]]
 * [[Comment]]
 * [[Board]]
