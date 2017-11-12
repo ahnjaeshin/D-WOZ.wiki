@@ -74,6 +74,7 @@
 * [[ExperimentModel]]
 * [[AgentModel]]
   * [[DialogModel]]
+  * [[BehaviorModel]]
 * [[TestModel]]
 * [[CommentModel]]
 * [[AlarmModel]]
