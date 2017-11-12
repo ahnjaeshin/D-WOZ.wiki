@@ -6,21 +6,25 @@
 # [[Components]]
 
 * Landing
-    * [[LandingComponent]]
+  * [[LandingComponent]]
 * Experiment
-    * [[ExperimentListComponent]]
-    * [[ExperimentDetailComponent]]
-    * [[ExperimentCreateComponent]]
-    * [[ExperimentAnalysisComponent]]
-    * [[ExperimentEditComponent]]
-    * [[ExperimentTestComponent]]
+  * [[ExperimentListComponent]]
+  * [[ExperimentDetailComponent]]
+  * [[ExperimentCreateComponent]]
+  * [[ExperimentAnalysisComponent]]
+  * [[ExperimentEditComponent]]
+  * [[ExperimentTestComponent]]
+* Agent
+  * [[AgentListComponent]]
+  * [[AgentDetailComponent]]
+  * [[AgentEditComponent]]
+  * [[AgentCreateComponent]]
 * Test
-    * [[TestListComponent]]
-    * [[TestDetailComponent]]
+  * [[TestListComponent]]
+  * [[TestDetailComponent]]
 * Signin
-    * [[SigninComponent]]
-    * [[Signupcomponent]]
-
+  * [[SigninComponent]]
+  * [[Signupcomponent]]
 
 # [[Classes and Interfaces]]
 
