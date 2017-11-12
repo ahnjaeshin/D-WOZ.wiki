@@ -8,8 +8,12 @@ json
       dialogs: [
         {
           id: number,
-          trigger: string,
-          action: string,
+          trigger: {
+            listen: string,
+          },
+          action: {
+            talk: string,
+          },
           behavior: [
             {
               id: number,
