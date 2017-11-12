@@ -1,26 +1,33 @@
-default : landing page  
-
+## landing (default page)
 `/landing` : [[LandingComponent]]  
 => /test  
 => /signin  
-=> /experiment (login needed)  
+=> /experiment (if login login needed)  
 
-`/experiments` : [[ExperimentListComponent]]
+## experiments  
+`/experiments` : [[ExperimentListComponent]]  
+=> see experiment detail  
+=> create new experiment  
+=> see agents list
 
-`/experiments/:id` : [[ExperimentDetailComponent]]
-
-`/experiments/create` : [[ExperimentCreateComponent]]
-
-`/experiments/:id/analysis` : [[ExperimentAnalysisComponent]]
-
-`/experiments/:id/edit` : [[ExperimentEditComponent]]
-
+`/experiments/create` : [[ExperimentCreateComponent]]  
+`/experiments/:id` : [[ExperimentDetailComponent]]  
+=> can edit experiments  
+`/experiments/:id/analysis` : [[ExperimentAnalysisComponent]]  
+`/experiments/:id/edit` : [[ExperimentEditComponent]]  
 `/experiments/:id/test` : [[ExperimentTestComponent]]  
-=> create new test instance with code
+=> create new test instance with code  
 
-`/test` : [[TestListComponent]]
+## agents  
+`/agents` : [[AgentListComponent]]  
+`/agents/:id` : [[AgentDetailComponent]]  
+`/agents/:id/edit` : [[AgentEditComponent]]  
+`/agents/create` : [[AgentCreateComponent]]  
 
-`/test/:id` : [[TestDetailComponent]]
+## tests
+`/tests` : [[TestListComponent]]   
+`/tests/:code` : [[TestDetailComponent]]  
 
+## signin
 `/signin` : [[SigninComponent]]  
 `/signup` : [[Signupcomponent]]
