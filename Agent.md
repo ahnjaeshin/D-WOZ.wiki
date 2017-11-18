@@ -4,7 +4,7 @@ export class Agent {
   name: string;
   dialogs: Array<Dialog>;
   explanation: string;
-  experiments : Array<number>;
+  experiments : Array<Experiment>;
 }
 
 export class Dialog {
