@@ -1,42 +1,17 @@
-json
+json format of one agent
 ```
-{
-  body: [
-    {
-      id: number,
-      name: string,
-      dialogs: [
-        {
-          id: number,
-          trigger: {
-            listen: string,
-          },
-          action: {
-            talk: string,
-          },
-          behaviors: [
-            {
-              id: number,
-              behavior: string
-              next_dialog_id: number
-            },
-            {
-              id: number,
-              behavior: string
-              next_dialog_id: number
-            },
-          ]
-        }, 
-        {
-          id: number,
-          trigger: string,
-          action: string,
-          behavior: [         ]
-        }, 
-      ],
-      explanation: string
-      experiments: [experiment ids, ]
-    }
-  ]
+body: {
+  id: number,
+  name: string,
+  triggers: [
+    { trigger: string, dialog: number }, { ... }      
+  ],
+  dialogs: [
+    { action: string, behaviors: number }, { ... }
+  ],
+  behaviors: [
+    { behavior: string, next_dialog: number }, { ... }
+  ],
+  explanation: string
 }
 ```
